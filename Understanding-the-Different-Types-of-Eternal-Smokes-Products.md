@@ -35,6 +35,9 @@ Understanding the available product types helps make the selection process more 
 **Contact Us:**
 
 **Business Name:** Black Shisha Canada
+
 **Phone No:** 613 295 4045
+
 **Website:** https://blackshisha.ca/
+
 **Email Address:** info@blackshisha.ca
