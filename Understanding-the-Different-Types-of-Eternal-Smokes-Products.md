@@ -1,9 +1,11 @@
 For hookah enthusiasts, choosing the right product can make it easier to personalize a setup around preferred flavours, formats, and usage habits. [Eternal Smokes](https://blackshisha.ca/products/eternal-smoke) is a name that appears in the modern hookah and shisha market, offering products designed for users looking to explore different options beyond traditional tobacco-based choices.
+
 At **Black Shisha Canada**, we believe understanding the differences between product types is an important first step before making a purchase.
 
 **What Are Eternal Smokes Products?**
 
 Eternal Smokes products are associated with the modern shisha category and are available in different flavour profiles and product formats. Depending on the specific product, ingredients, preparation requirements, and intended use can vary.
+
 Because product availability and formulations may change, customers should always check the packaging and current product information before purchasing or using a product.
 
 **Different Types to Explore**
@@ -23,6 +25,7 @@ Single-flavour products can be a straightforward choice for users who already kn
 **How to Choose the Right Product**
 
 Before selecting an Eternal Smokes product, consider your preferred flavour profile, compatible hookah setup, product ingredients, and how the product is intended to be used. It is also important to follow all manufacturer instructions and applicable age requirements and regulations.
+
 At [Black Shisha Canada](https://blackshisha.ca/), we recommend reviewing product details carefully and choosing products that match your preferences and setup. Exploring different **Eternal Smokes** options can be a simple way to discover new flavour profiles while building a hookah collection that suits your individual tastes.
 
 **Final Thoughts**
